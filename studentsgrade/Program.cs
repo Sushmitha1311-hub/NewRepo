@@ -6,7 +6,7 @@ class Program
     // Dictionary to store student name and grade
     static Dictionary<string, List<int>> studentGrades = new Dictionary<string, List<int>>();
 
-    static void Main()
+    static void Main()  
     {
         bool running = true;
 
